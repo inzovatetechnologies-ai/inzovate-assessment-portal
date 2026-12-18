@@ -61,7 +61,22 @@ export default function App() {
   });
   const [examResultData, setExamResultData] = useState<any>(null);
   const [isExamCompleted, setIsExamCompleted] = useState<boolean>(() => {
-    return localStorage.getItem('inzovate_exam_completed') === 'true';
+    try {
+      const savedUser = localStorage.getItem('inzovate_user');
+      const savedToken = localStorage.getItem('inzovate_token');
+      if (!savedUser || !isValidJwtToken(savedToken)) {
+        localStorage.removeItem('inzovate_exam_completed');
+        return false;
+      }
+      const parsed = JSON.parse(savedUser);
+      if (parsed?.assessmentStatus === 'Completed' || parsed?.assessmentStatus === 'Terminated') {
+        return true;
+      }
+      localStorage.removeItem('inzovate_exam_completed');
+      return false;
+    } catch {
+      return false;
+    }
   });
 
   // Authentication Modals
