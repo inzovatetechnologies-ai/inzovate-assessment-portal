@@ -266,9 +266,9 @@ export const WebcamFeed: React.FC<WebcamFeedProps> = ({
             }
           }
 
-          // Alternate object detection & face detection across ticks to keep UI clicks 100% lag-free
-          // 1. Mobile Phone Detection (on odd ticks, or every 2nd tick)
-          if (objectModel && checkTick % 2 === 1) {
+          // Throttle heavy TF.js inference so lab laptops stay 100% lag-free on question clicks
+          // Mobile Phone Detection every 3rd tick (~12s); Face Detection on other ticks (~4s)
+          if (objectModel && checkTick % 3 === 0) {
             const objects = await objectModel.detect(video);
             if (cancelled) return;
             const phone = objects.find(
@@ -289,8 +289,7 @@ export const WebcamFeed: React.FC<WebcamFeedProps> = ({
             }
           }
 
-          // 2. Face, Head Turn & Looking Down (> 1s) Detection (on even ticks)
-          if (faceModel && checkTick % 2 === 0) {
+          if (faceModel && checkTick % 3 !== 0) {
             const faces = await faceModel.estimateFaces(video, false);
             if (cancelled) return;
 
@@ -354,7 +353,7 @@ export const WebcamFeed: React.FC<WebcamFeedProps> = ({
         }
 
         if (!cancelled) {
-          timerId = setTimeout(runCheck, 1400);
+          timerId = setTimeout(runCheck, 4000);
         }
       };
 

@@ -3,9 +3,6 @@ import { api } from '../services/api';
 import { User } from '../types';
 import {
   CheckCircle2,
-  Clock,
-  Building,
-  Briefcase,
   FileCheck2,
   LogOut,
   ShieldCheck,
@@ -56,7 +53,6 @@ export const CandidateResultPage: React.FC<CandidateResultPageProps> = ({
     loadResult();
   }, [currentUser, resultData]);
 
-  // Strict Instant Scroll-To-Top on Mount
   useEffect(() => {
     window.scrollTo({ top: 0, left: 0, behavior: 'instant' as ScrollBehavior });
     document.documentElement.scrollTop = 0;
@@ -72,23 +68,10 @@ export const CandidateResultPage: React.FC<CandidateResultPageProps> = ({
     );
   }
 
-  const candidateName =
-    (result?.candidateName && result.candidateName !== 'Candidate' ? result.candidateName : null) ||
-    currentUser?.fullName ||
-    'Registered Candidate';
-  const candidateId =
-    result?.candidateDisplayId || result?.candidateId || currentUser?.candidateId || 'Verified Candidate';
-  const jobRole =
-    result?.jobRoleTitle || (currentUser as any)?.jobRoleTitle || (currentUser as any)?.domain || 'Applied Role';
-  const domainName =
-    result?.domainName || (currentUser as any)?.domainName || 'Assessment Domain';
-  const collegeName =
-    result?.collegeName || (currentUser as any)?.collegeName || currentUser?.collegeId || 'Campus Drive Institution';
-  const submittedAt = result?.completedAt ? new Date(result.completedAt) : new Date();
+  const isTerminated = result?.status === 'Terminated';
 
   return (
-    <div className="max-w-3xl mx-auto px-4 py-12 space-y-8">
-      {/* Top Completion Header Card */}
+    <div className="max-w-2xl mx-auto px-4 py-12 space-y-8">
       <div className="bg-white rounded-3xl border border-slate-200/80 shadow-xl overflow-hidden">
         <div className="bg-gradient-to-r from-[#0A1128] via-[#101F42] to-[#0A1128] text-white p-8 text-center space-y-4">
           <div className="flex justify-center mb-1">
@@ -103,12 +86,12 @@ export const CandidateResultPage: React.FC<CandidateResultPageProps> = ({
 
           <div className="space-y-1.5">
             <span className="text-[11px] font-bold tracking-widest text-emerald-400 uppercase">
-              {result?.status === 'Terminated' ? 'Assessment Terminated & Locked' : 'Already Completed'}
+              {isTerminated ? 'Assessment Terminated' : 'Assessment Completed'}
             </span>
             <h1 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
-              {result?.status === 'Terminated'
-                ? 'Assessment Session Terminated'
-                : 'Already You Completed the Assessment'}
+              {isTerminated
+                ? 'Your assessment session has been terminated.'
+                : 'Your assessment has been completed successfully.'}
             </h1>
             <p className="text-xs text-slate-300 max-w-md mx-auto">
               INZOVATE TECHNOLOGIES PRIVATE LIMITED • CIN: U62011TZ2025PTC036329
@@ -116,13 +99,12 @@ export const CandidateResultPage: React.FC<CandidateResultPageProps> = ({
           </div>
         </div>
 
-        {/* Professional Submission Confirmation */}
         <div className="p-6 sm:p-8 space-y-6">
-          <div className="p-6 rounded-2xl bg-gradient-to-r from-emerald-50 to-teal-50 border border-emerald-200 shadow-sm space-y-3 text-center sm:text-left">
+          <div className="p-6 rounded-2xl bg-gradient-to-r from-emerald-50 to-teal-50 border border-emerald-200 shadow-sm space-y-3 text-center">
             <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
-              <span className="inline-flex items-center justify-center sm:justify-start space-x-1.5 px-3 py-1 rounded-full text-xs font-bold bg-emerald-600 text-white uppercase tracking-wider shadow-sm w-fit mx-auto sm:mx-0">
+              <span className="inline-flex items-center justify-center space-x-1.5 px-3 py-1 rounded-full text-xs font-bold bg-emerald-600 text-white uppercase tracking-wider shadow-sm w-fit mx-auto sm:mx-0">
                 <FileCheck2 className="w-3.5 h-3.5" />
-                <span>Status: Submitted &amp; Recorded</span>
+                <span>Submitted &amp; Recorded</span>
               </span>
               <span className="inline-flex items-center justify-center space-x-1 text-[11px] font-semibold text-emerald-800">
                 <ShieldCheck className="w-4 h-4 text-emerald-600" />
@@ -130,62 +112,13 @@ export const CandidateResultPage: React.FC<CandidateResultPageProps> = ({
               </span>
             </div>
 
-            <h2 className="text-lg sm:text-xl font-bold text-slate-900 tracking-tight">
-              {result?.status === 'Terminated'
-                ? 'Your assessment session has been finalized and locked.'
-                : 'Your assessment has already been completed and submitted.'}
-            </h2>
-            <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-              Your responses have been securely saved for evaluation by our recruitment team. Only one attempt per
-              registered Email and Mobile Number is permitted. Official evaluation outcomes and next-round interview
-              schedules will be communicated directly by <strong>Inzovate Technologies HR</strong> or your campus
-              placement office.
+            <p className="text-xs sm:text-sm text-slate-600 leading-relaxed pt-1">
+              Your responses have been securely saved. Only one attempt per registered Email and Mobile Number is permitted.
+              Further updates will be communicated directly by <strong>Inzovate Technologies HR</strong> or your campus placement office.
             </p>
           </div>
 
-          {/* Candidate Identification Summary (No Marks / No Scores) */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
-              <span className="text-[11px] font-medium text-slate-400 uppercase tracking-wide">Candidate Name</span>
-              <p className="text-sm font-bold text-slate-800">{candidateName}</p>
-              <p className="text-xs font-mono text-slate-500">Candidate ID: {candidateId}</p>
-            </div>
-
-            <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
-              <span className="text-[11px] font-medium text-slate-400 uppercase tracking-wide">Applied Role &amp; Domain</span>
-              <p className="text-sm font-bold text-slate-800 flex items-center">
-                <Briefcase className="w-3.5 h-3.5 mr-1.5 text-blue-600 shrink-0" />
-                <span>{jobRole}</span>
-              </p>
-              <p className="text-xs text-sky-600 font-semibold">{domainName}</p>
-            </div>
-
-            <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
-              <span className="text-[11px] font-medium text-slate-400 uppercase tracking-wide">Institution / College</span>
-              <p className="text-sm font-bold text-slate-800 flex items-center">
-                <Building className="w-3.5 h-3.5 mr-1.5 text-slate-500 shrink-0" />
-                <span>{collegeName}</span>
-              </p>
-              <p className="text-xs text-slate-500">Official Drive Participant</p>
-            </div>
-
-            <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
-              <span className="text-[11px] font-medium text-slate-400 uppercase tracking-wide">Submission Time</span>
-              <p className="text-sm font-bold text-slate-800 flex items-center">
-                <Clock className="w-3.5 h-3.5 mr-1.5 text-slate-500 shrink-0" />
-                <span>
-                  {submittedAt.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })} •{' '}
-                  {submittedAt.toLocaleDateString()}
-                </span>
-              </p>
-              <p className="text-xs text-slate-500 font-mono">
-                Ref: {result?.sessionId || 'SESSION-SUBMITTED'}
-              </p>
-            </div>
-          </div>
-
-          {/* Actions */}
-          <div className="flex flex-col sm:flex-row items-center justify-end gap-3 pt-4 border-t border-slate-100">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
             {onNavigateHome && (
               <button
                 type="button"

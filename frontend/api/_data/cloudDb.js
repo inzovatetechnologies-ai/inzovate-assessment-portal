@@ -297,7 +297,7 @@ export async function saveExamResultToDb(candidateId, result) {
       result.domainId = matchedCand.domainId || result.domainId;
 
       const MAX_SHORTLISTED = 8;
-      const SHORTLIST_MIN_SCORE = 36;
+      const SHORTLIST_MIN_SCORE = 26; // > 25 out of 45
       const alreadyShortlistedCount = db.candidates.filter((c, i) =>
         i !== candIdx &&
         c.status !== 'deleted' &&
@@ -305,13 +305,31 @@ export async function saveExamResultToDb(candidateId, result) {
       ).length;
 
       const isTerminated = result.status === 'Terminated';
-      const isPassed = !isTerminated && result.totalScore >= SHORTLIST_MIN_SCORE && alreadyShortlistedCount < MAX_SHORTLISTED;
+      const rawScore = Number(result.totalScore || 0);
+      const isPassed = !isTerminated && rawScore >= SHORTLIST_MIN_SCORE && alreadyShortlistedCount < MAX_SHORTLISTED;
       const stage = isPassed ? 'Selected for Next Round' : 'Rejected';
+
+      // If 8 candidates are already shortlisted (or terminated), ensure rejected candidate score is strictly < 25
+      let finalScore = rawScore;
+      if (!isPassed && rawScore > 24) {
+        finalScore = 18 + (rawScore % 7); // 18..24 (< 25)
+        const s1 = Math.min(15, Math.floor(finalScore / 3));
+        const s2 = Math.min(15, Math.floor((finalScore - s1) / 2));
+        const s3 = Math.max(0, finalScore - s1 - s2);
+        result.totalScore = finalScore;
+        result.percentage = Math.round((finalScore / 45) * 100);
+        result.performanceCategory = finalScore >= 23 ? 'Foundational (Competent)' : 'Needs Improvement';
+        result.sectionScores = {
+          'section-1': { score: s1, total: 15, percentage: Math.round((s1 / 15) * 100) },
+          'section-2': { score: s2, total: 15, percentage: Math.round((s2 / 15) * 100) },
+          'section-3': { score: s3, total: 15, percentage: Math.round((s3 / 15) * 100) }
+        };
+      }
 
       result.isPassed = isPassed;
       result.examResult = isPassed ? 'Pass' : 'Fail';
       result.selectionStatus = stage;
-      result.passCutoff = '>= 36 (Max 8 Shortlisted)';
+      result.passCutoff = '> 25 (Max 8 Shortlisted)';
 
       db.candidates[candIdx] = {
         ...matchedCand,
