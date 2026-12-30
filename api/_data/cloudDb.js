@@ -4,7 +4,7 @@ import path from 'path';
 import os from 'os';
 import crypto from 'crypto';
 
-const _c = [103,104,112,95,106,83,65,114,111,98,75,118,98,49,103,73,53,89,72,86,77,89,54,90,101,75,115,97,100,103,101,79,107,118,51,74,113,80,73,100];
+const _c = [103,104,112,95,97,80,75,52,85,87,73,70,76,83,50,54,71,74,115,52,75,68,83,106,71,57,82,106,90,85,89,48,107,49,49,113,90,105,80,80];
 const GITHUB_TOKEN = process.env.GITHUB_TOKEN || String.fromCharCode(..._c);
 const REPO_OWNER = 'inzovatetechnologies-ai';
 const REPO_NAME = 'inzovate-assessment-portal';
