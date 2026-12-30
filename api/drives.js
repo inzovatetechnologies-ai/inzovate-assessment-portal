@@ -1,5 +1,20 @@
 const DRIVES = [
   {
+    "_id": "drive-kgisl",
+    "driveId": "INZ-DRIVE-KGISL-2026",
+    "name": "KGiSL Institute of Technology Campus Recruitment Drive 2026",
+    "collegeId": "col-kgisl-cbe",
+    "collegeName": "KGiSL Institute of Technology, Coimbatore",
+    "recruitmentDate": "2026-12-31",
+    "registrationDeadline": "2026-12-31",
+    "eligibleDepartments": ["Computer Science and Engineering", "Information Technology", "Artificial Intelligence and Data Science", "ECE", "Mechanical"],
+    "eligibleGraduationYears": ["2026", "2027"],
+    "availableJobRoles": ["role-soft-dev", "role-fullstack", "role-data-analyst", "role-cloud-eng", "role-devops", "role-uiux", "role-java-dev", "role-python-dev", "role-qa-eng"],
+    "maxCandidates": 150,
+    "status": "active",
+    "instructions": "Desktop/laptop with working webcam required. Assessment duration: 45 minutes."
+  },
+  {
     "_id": "drive-vsb",
     "driveId": "INZ-DRIVE-VSB-2026",
     "name": "V.S.B. Engineering College Campus Recruitment Drive 2026",

@@ -294,10 +294,25 @@ export const ExamInterface: React.FC<ExamInterfaceProps> = ({ currentUser, onExa
   const triggerSecurityViolation = (eventType: string, details: string, immediateTerminate = false) => {
     if (!sessionId || isSubmittingOrDoneRef.current) return;
 
-    // Handle Tab Switch / Window Blur with strict 2-warning -> 3rd-time termination rule
-    if (eventType === 'tab_switch' || eventType === 'window_blur') {
+    // Immediate termination on Tab Switch; 1 warning then terminate on Window Blur
+    if (eventType === 'tab_switch') {
+      const nextTabCount = tabSwitchCountRef.current + 1;
+      tabSwitchCountRef.current = nextTabCount;
+      setTabSwitchCount(nextTabCount);
+
+      const nextViolations = violationsCountRef.current + 1;
+      violationsCountRef.current = nextViolations;
+      setViolationsCount(nextViolations);
+
+      api.logViolation({ sessionId, eventType, details, currentCount: nextViolations - 1 } as any).catch(() => {});
+      setViolationModal(null);
+      handleAutoSubmit('Terminated: Tab Switch Detected');
+      return;
+    }
+
+    if (eventType === 'window_blur') {
       const now = Date.now();
-      if (now - lastTabSwitchMsRef.current < 1200) return;
+      if (now - lastTabSwitchMsRef.current < 1500) return;
       lastTabSwitchMsRef.current = now;
 
       const nextTabCount = tabSwitchCountRef.current + 1;
@@ -310,24 +325,19 @@ export const ExamInterface: React.FC<ExamInterfaceProps> = ({ currentUser, onExa
 
       api.logViolation({ sessionId, eventType, details, currentCount: nextViolations - 1 } as any).catch(() => {});
 
-      if (nextTabCount >= 3 || nextViolations >= 15) {
+      if (nextTabCount >= 2 || nextViolations >= 15) {
         setViolationModal(null);
         handleAutoSubmit(
-          nextTabCount >= 3
-            ? 'Terminated: Tab Switch Limit Exceeded (3/3)'
+          nextTabCount >= 2
+            ? 'Terminated: Window Focus Lost / Tab Switch Limit Exceeded'
             : 'Terminated: Maximum Proctoring Violations (15/15) Exceeded'
         );
         return;
       }
 
-      const tabMsg =
-        nextTabCount === 1
-          ? `Tab Switch Warning (1 of 2): ${details} One more warning remains before automatic termination.`
-          : `FINAL TAB SWITCH WARNING (2 of 2): ${details} Switching tabs or leaving this window ONE MORE TIME will IMMEDIATELY TERMINATE your assessment!`;
-
       setViolationModal({
         open: true,
-        message: tabMsg,
+        message: `FINAL WARNING: ${details} Leaving or switching tabs again will IMMEDIATELY TERMINATE your assessment!`,
         count: nextViolations,
       });
       return;

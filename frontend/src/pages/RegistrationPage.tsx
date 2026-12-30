@@ -291,11 +291,13 @@ export const RegistrationPage: React.FC<RegistrationPageProps> = ({
           domainId: selectedDomain?._id || formData.domainId,
           domainName: domainName,
           collegeName: formData.collegeName,
+          assessmentStatus: 'Ready',
         };
         try {
           localStorage.setItem('inzovate_user', JSON.stringify(enrichedCandidate));
           if (res.token) localStorage.setItem('inzovate_token', res.token);
           localStorage.removeItem('inzovate_exam_completed');
+          localStorage.removeItem('inzovate_session_id');
         } catch (e) {}
 
         const infoObj = {

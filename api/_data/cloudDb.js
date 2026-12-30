@@ -296,15 +296,30 @@ export async function saveExamResultToDb(candidateId, result) {
       result.jobRoleId = matchedCand.jobRoleId || result.jobRoleId;
       result.domainId = matchedCand.domainId || result.domainId;
 
-      const isPassed = result.totalScore > 25;
+      const MAX_SHORTLISTED = 8;
+      const SHORTLIST_MIN_SCORE = 36;
+      const alreadyShortlistedCount = db.candidates.filter((c, i) =>
+        i !== candIdx &&
+        c.status !== 'deleted' &&
+        (c.isPassed === true || c.recruitmentStage === 'Selected for Next Round')
+      ).length;
+
+      const isTerminated = result.status === 'Terminated';
+      const isPassed = !isTerminated && result.totalScore >= SHORTLIST_MIN_SCORE && alreadyShortlistedCount < MAX_SHORTLISTED;
       const stage = isPassed ? 'Selected for Next Round' : 'Rejected';
+
+      result.isPassed = isPassed;
+      result.examResult = isPassed ? 'Pass' : 'Fail';
+      result.selectionStatus = stage;
+      result.passCutoff = '>= 36 (Max 8 Shortlisted)';
+
       db.candidates[candIdx] = {
         ...matchedCand,
         jobRoleTitle: result.jobRoleTitle,
         domainName: result.domainName,
         jobRoleId: result.jobRoleId,
         domainId: result.domainId,
-        assessmentStatus: result.status === 'Terminated' ? 'Terminated' : 'Completed',
+        assessmentStatus: isTerminated ? 'Terminated' : 'Completed',
         assessmentResult: result,
         totalScore: result.totalScore,
         percentage: result.percentage,

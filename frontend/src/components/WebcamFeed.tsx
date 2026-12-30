@@ -157,12 +157,12 @@ export const WebcamFeed: React.FC<WebcamFeedProps> = ({
       if (onViolationRef.current) {
         onViolationRef.current('camera_off', 'Webcam is turned off or blocked! Please allow and keep your camera ON.');
       }
-    }, 4500);
+    }, 6000);
     const repeatTimer = setInterval(() => {
       if (onViolationRef.current) {
         onViolationRef.current('camera_off', 'Webcam is turned off or blocked! Please allow and keep your camera ON.');
       }
-    }, 6500);
+    }, 10000);
     return () => {
       clearTimeout(startGrace);
       clearInterval(repeatTimer);

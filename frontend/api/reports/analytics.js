@@ -20,7 +20,7 @@ export default async function handler(req, res) {
 
     const totalRegistered = candidates.length;
     const completedAssessments = candidates.filter(c => c.assessmentStatus === 'Completed' || c.totalScore !== undefined).length;
-    const shortlistedCount = candidates.filter(c => (c.totalScore || 0) > 25).length;
+    const shortlistedCount = candidates.filter(c => c.isPassed === true || c.recruitmentStage === 'Selected for Next Round').length;
     const underReviewCount = completedAssessments - shortlistedCount;
     const pendingAssessmentCount = totalRegistered - completedAssessments;
 

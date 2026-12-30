@@ -1,5 +1,33 @@
 export const COLLEGES = [
   {
+    "_id": "col-kgisl-cbe",
+    "name": "KGiSL Institute of Technology, Coimbatore",
+    "district": "Coimbatore",
+    "code": "KGISL-CBE",
+    "university": "Anna University",
+    "address": "KGiSL Campus, 365, Thudiyalur Road, Saravanampatti, Coimbatore, Tamil Nadu, 641035",
+    "placementOfficer": "Placement Cell",
+    "contactEmail": "placement@kgkite.ac.in",
+    "phoneNumber": "+91 422 441 9999",
+    "departments": [
+      "Computer Science and Engineering",
+      "Information Technology",
+      "Artificial Intelligence and Data Science",
+      "Computer Science and Business Systems",
+      "Electronics and Communication Engineering",
+      "Mechanical Engineering"
+    ],
+    "graduationYears": [
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "status": "active",
+    "createdAt": "2026-12-30T13:00:00.000Z",
+    "updatedAt": "2026-12-30T13:00:00.000Z"
+  },
+  {
     "_id": "col-vsb-karur",
     "name": "V.S.B. Engineering College, Karur",
     "district": "Karur",
