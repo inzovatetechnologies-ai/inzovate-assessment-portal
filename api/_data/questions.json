@@ -3,213 +3,117 @@
     "_id": "q-apt-01",
     "section": "section-1",
     "category": "Quantitative Aptitude",
-    "topic": "Percentages",
-    "difficulty": "Easy",
-    "question": "A tech company increased its employee referral bonus from ₹20,000 to ₹25,000. What is the percentage increase in the referral bonus?",
+    "topic": "Permutations & Combinations",
+    "difficulty": "Hard",
+    "question": "In how many distinct ways can 5 software engineers and 4 QA analysts be seated around a circular table such that no two QA analysts sit adjacent to each other?",
     "options": [
       {
         "id": "A",
-        "text": "20%"
+        "text": "2,880"
       },
       {
         "id": "B",
-        "text": "25%"
+        "text": "1,440"
       },
       {
         "id": "C",
-        "text": "30%"
+        "text": "5,760"
       },
       {
         "id": "D",
-        "text": "15%"
+        "text": "720"
       }
     ],
-    "correctOption": "B",
-    "explanation": "Increase = 25,000 - 20,000 = 5,000. Percentage Increase = (5000 / 20000) * 100 = 25%.",
+    "correctOption": "A",
+    "explanation": "5 engineers around a circle: (5-1)! = 24 ways. They create 5 gaps. 4 QA analysts in 5 gaps: P(5,4) = 120 ways. Total = 24 * 120 = 2,880.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.481Z",
-    "updatedAt": "2026-11-18T05:41:47.481Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-apt-02",
     "section": "section-1",
     "category": "Quantitative Aptitude",
-    "topic": "Profit and Loss",
-    "difficulty": "Medium",
-    "question": "A software vendor sells a license for ₹8,400, thereby making a profit of 20%. At what cost price did the vendor procure the software?",
+    "topic": "Probability & Bayes Theorem",
+    "difficulty": "Hard",
+    "question": "Server A handles 60% of API requests with a 2% error rate, and Server B handles 40% with a 5% error rate. If a randomly observed request fails, what is the probability that it was processed by Server B?",
     "options": [
       {
         "id": "A",
-        "text": "₹6,800"
+        "text": "3/8"
       },
       {
         "id": "B",
-        "text": "₹7,000"
+        "text": "5/8"
       },
       {
         "id": "C",
-        "text": "₹7,200"
+        "text": "2/5"
       },
       {
         "id": "D",
-        "text": "₹6,500"
+        "text": "5/11"
       }
     ],
     "correctOption": "B",
-    "explanation": "SP = CP * (1 + Profit%). 8400 = CP * 1.2 => CP = 8400 / 1.2 = ₹7,000.",
+    "explanation": "P(Fail|A)*P(A) = 0.02*0.60 = 0.012. P(Fail|B)*P(B) = 0.05*0.40 = 0.020. P(B|Fail) = 0.020 / (0.012 + 0.020) = 20/32 = 5/8.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.482Z",
-    "updatedAt": "2026-11-18T05:41:47.482Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-apt-03",
     "section": "section-1",
     "category": "Quantitative Aptitude",
-    "topic": "Time and Work",
-    "difficulty": "Medium",
-    "question": "Developer A can build a microservice module in 12 days, while Developer B can build the same module in 24 days. Working together, in how many days can they complete the module?",
+    "topic": "Time, Work & Pipes",
+    "difficulty": "Hard",
+    "question": "Pipe A fills a tank in 10 hours, Pipe B in 15 hours, and Drain C empties it in 30 hours. If A is open continuously while B and C are opened alternately for 1 hour each starting with B in hour 1, in how many hours will the tank be completely full?",
     "options": [
       {
         "id": "A",
-        "text": "6 days"
+        "text": "8 hours 24 minutes"
       },
       {
         "id": "B",
-        "text": "8 days"
+        "text": "8 hours 40 minutes"
       },
       {
         "id": "C",
-        "text": "9 days"
+        "text": "9 hours 12 minutes"
       },
       {
         "id": "D",
-        "text": "10 days"
+        "text": "7 hours 48 minutes"
       }
     ],
-    "correctOption": "B",
-    "explanation": "Work done per day = 1/12 + 1/24 = (2 + 1)/24 = 3/24 = 1/8. Total time = 8 days.",
+    "correctOption": "A",
+    "explanation": "Hr1 (A+B) = 1/10 + 1/15 = 5/30. Hr2 (A-C) = 1/10 - 1/30 = 2/30. 2-hr cycle = 7/30. After 4 cycles (8 hrs) = 28/30. Remaining 2/30 filled by (A+B) at 5/30 per hr => 2/5 hr = 24 min. Total = 8 hours 24 minutes.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.484Z",
-    "updatedAt": "2026-11-18T05:41:47.484Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-apt-04",
     "section": "section-1",
     "category": "Quantitative Aptitude",
-    "topic": "Time, Speed and Distance",
-    "difficulty": "Medium",
-    "question": "A fiber optic data pulse travels a round trip to a remote data center at 180 km/h and returns along the same route at 120 km/h. What is the average speed of data propagation for the round trip?",
-    "options": [
-      {
-        "id": "A",
-        "text": "144 km/h"
-      },
-      {
-        "id": "B",
-        "text": "150 km/h"
-      },
-      {
-        "id": "C",
-        "text": "140 km/h"
-      },
-      {
-        "id": "D",
-        "text": "160 km/h"
-      }
-    ],
-    "correctOption": "A",
-    "explanation": "Average speed for equal distance = 2 * v1 * v2 / (v1 + v2) = 2 * 180 * 120 / (180 + 120) = 43200 / 300 = 144 km/h.",
-    "marks": 1,
-    "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.486Z",
-    "updatedAt": "2026-11-18T05:41:47.486Z"
-  },
-  {
-    "_id": "q-apt-05",
-    "section": "section-1",
-    "category": "Quantitative Aptitude",
-    "topic": "Ratio and Proportion",
-    "difficulty": "Easy",
-    "question": "The ratio of frontend engineers to backend engineers in an Inzovate project team is 3:5. If there are 40 engineers in total, how many are backend engineers?",
-    "options": [
-      {
-        "id": "A",
-        "text": "15"
-      },
-      {
-        "id": "B",
-        "text": "20"
-      },
-      {
-        "id": "C",
-        "text": "25"
-      },
-      {
-        "id": "D",
-        "text": "30"
-      }
-    ],
-    "correctOption": "C",
-    "explanation": "Total ratio parts = 3 + 5 = 8. Backend engineers = (5 / 8) * 40 = 25.",
-    "marks": 1,
-    "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.487Z",
-    "updatedAt": "2026-11-18T05:41:47.487Z"
-  },
-  {
-    "_id": "q-apt-06",
-    "section": "section-1",
-    "category": "Quantitative Aptitude",
-    "topic": "Averages",
-    "difficulty": "Easy",
-    "question": "A recruitment team conducted 5 drives across colleges. The candidate counts shortlisted were 32, 45, 28, 55, and 40. What is the average number of shortlisted candidates per drive?",
-    "options": [
-      {
-        "id": "A",
-        "text": "38"
-      },
-      {
-        "id": "B",
-        "text": "40"
-      },
-      {
-        "id": "C",
-        "text": "42"
-      },
-      {
-        "id": "D",
-        "text": "44"
-      }
-    ],
-    "correctOption": "B",
-    "explanation": "Sum = 32 + 45 + 28 + 55 + 40 = 200. Average = 200 / 5 = 40.",
-    "marks": 1,
-    "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.489Z",
-    "updatedAt": "2026-11-18T05:41:47.489Z"
-  },
-  {
-    "_id": "q-apt-07",
-    "section": "section-1",
-    "category": "Quantitative Aptitude",
-    "topic": "Number Systems",
+    "topic": "Number Theory & Remainders",
     "difficulty": "Hard",
-    "question": "What is the remainder when (7^84 + 3) is divided by 8?",
+    "question": "What is the remainder when 7^2026 + 3^2026 is divided by 10?",
     "options": [
       {
         "id": "A",
-        "text": "1"
-      },
-      {
-        "id": "B",
         "text": "2"
       },
       {
-        "id": "C",
+        "id": "B",
         "text": "4"
+      },
+      {
+        "id": "C",
+        "text": "8"
       },
       {
         "id": "D",
@@ -217,211 +121,243 @@
       }
     ],
     "correctOption": "C",
-    "explanation": "7 = -1 (mod 8). 7^84 = (-1)^84 = 1 (mod 8). So (7^84 + 3) = 1 + 3 = 4 (mod 8). Remainder is 4.",
+    "explanation": "2026 mod 4 = 2. Units digit of 7^2 = 9, units digit of 3^2 = 9. 9 + 9 = 18 -> remainder mod 10 is 8.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.490Z",
-    "updatedAt": "2026-11-18T05:41:47.490Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
+  },
+  {
+    "_id": "q-apt-05",
+    "section": "section-1",
+    "category": "Quantitative Aptitude",
+    "topic": "Compound Interest & Growth",
+    "difficulty": "Hard",
+    "question": "The difference between compound interest (compounded half-yearly) and simple interest on a sum at 20% per annum for 1.5 years is ₹620. What is the principal sum?",
+    "options": [
+      {
+        "id": "A",
+        "text": "₹18,000"
+      },
+      {
+        "id": "B",
+        "text": "₹20,000"
+      },
+      {
+        "id": "C",
+        "text": "₹24,000"
+      },
+      {
+        "id": "D",
+        "text": "₹25,000"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Rate per half-year = 10% for 3 periods. CI = P*(1.1^3 - 1) = 0.331P. SI = P*0.20*1.5 = 0.300P. Diff = 0.031P = 620 => P = 20,000.",
+    "marks": 1,
+    "isApproved": true,
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
+  },
+  {
+    "_id": "q-apt-06",
+    "section": "section-1",
+    "category": "Quantitative Aptitude",
+    "topic": "Mixtures & Alligation",
+    "difficulty": "Hard",
+    "question": "A 60-litre vessel contains milk and water in the ratio 3:2. 15 litres of the mixture are drawn off and replaced with pure water, and this exact process is repeated once more. What is the final quantity of milk left in the vessel?",
+    "options": [
+      {
+        "id": "A",
+        "text": "20.25 litres"
+      },
+      {
+        "id": "B",
+        "text": "21.60 litres"
+      },
+      {
+        "id": "C",
+        "text": "24.00 litres"
+      },
+      {
+        "id": "D",
+        "text": "18.75 litres"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Initial milk = 60*(3/5) = 36 L. After 2 replacements of 15/60 (=1/4): 36 * (3/4)^2 = 36 * 9/16 = 20.25 litres.",
+    "marks": 1,
+    "isApproved": true,
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
+  },
+  {
+    "_id": "q-apt-07",
+    "section": "section-1",
+    "category": "Quantitative Aptitude",
+    "topic": "Relative Speed & Trains",
+    "difficulty": "Hard",
+    "question": "Two trains A and B start simultaneously from stations X and Y towards each other. After crossing each other, A takes 4 hours 48 minutes to reach Y and B takes 3 hours 20 minutes to reach X. If A runs at 45 km/h, what is the speed of B?",
+    "options": [
+      {
+        "id": "A",
+        "text": "54 km/h"
+      },
+      {
+        "id": "B",
+        "text": "60 km/h"
+      },
+      {
+        "id": "C",
+        "text": "50 km/h"
+      },
+      {
+        "id": "D",
+        "text": "64 km/h"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "S_A / S_B = sqrt(t_B / t_A). t_A = 4.8 hrs = 24/5, t_B = 10/3 hrs. sqrt((10/3)/(24/5)) = sqrt(50/72) = sqrt(25/36) = 5/6. So 45 / S_B = 5/6 => S_B = 54 km/h.",
+    "marks": 1,
+    "isApproved": true,
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-apt-08",
     "section": "section-1",
     "category": "Quantitative Aptitude",
-    "topic": "Simple and Compound Interest",
-    "difficulty": "Medium",
-    "question": "An enterprise cloud storage budget of ₹50,000 yields simple interest of ₹9,000 over 3 years. What is the annual interest rate?",
+    "topic": "Logarithms & Algebra",
+    "difficulty": "Hard",
+    "question": "If log_2(x) + log_4(x) + log_16(x) = 21/4, what is the value of x?",
     "options": [
       {
         "id": "A",
-        "text": "5%"
+        "text": "8"
       },
       {
         "id": "B",
-        "text": "6%"
+        "text": "16"
       },
       {
         "id": "C",
-        "text": "7%"
+        "text": "32"
       },
       {
         "id": "D",
-        "text": "8%"
+        "text": "64"
       }
     ],
-    "correctOption": "B",
-    "explanation": "SI = (P * R * T) / 100 => 9000 = (50000 * R * 3) / 100 => 9000 = 1500 * R => R = 6%.",
+    "correctOption": "A",
+    "explanation": "Let y = log_2(x). Then y + y/2 + y/4 = (7/4)y = 21/4 => y = 3 => x = 2^3 = 8.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.491Z",
-    "updatedAt": "2026-11-18T05:41:47.491Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-log-09",
     "section": "section-1",
     "category": "Logical Reasoning",
-    "topic": "Number Series",
-    "difficulty": "Easy",
-    "question": "Find the next number in the sequence: 4, 9, 19, 39, 79, ?",
+    "topic": "Complex Number Series",
+    "difficulty": "Hard",
+    "question": "Find the next number in the series: 3, 10, 32, 99, 301, ?",
     "options": [
       {
         "id": "A",
-        "text": "119"
+        "text": "908"
       },
       {
         "id": "B",
-        "text": "139"
+        "text": "905"
       },
       {
         "id": "C",
-        "text": "159"
+        "text": "912"
       },
       {
         "id": "D",
-        "text": "169"
+        "text": "899"
       }
     ],
-    "correctOption": "C",
-    "explanation": "Pattern: (n * 2) + 1. 4*2+1=9, 9*2+1=19, 19*2+1=39, 39*2+1=79, 79*2+1=159.",
+    "correctOption": "A",
+    "explanation": "Pattern: *3 + 1, *3 + 2, *3 + 3, *3 + 4, *3 + 5. 301*3 + 5 = 903 + 5 = 908.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.493Z",
-    "updatedAt": "2026-11-18T05:41:47.493Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-log-10",
     "section": "section-1",
     "category": "Logical Reasoning",
-    "topic": "Coding and Decoding",
-    "difficulty": "Medium",
-    "question": "In a secret server protocol, if \"CLOUD\" is coded as \"ENQWF\", how will \"CYBER\" be coded using the identical shift logic?",
+    "topic": "Set Theory & Venn Diagrams",
+    "difficulty": "Hard",
+    "question": "In a batch of 120 developers, 70 know Python, 65 know Java, and 55 know Go. 35 know both Python and Java, 25 know both Java and Go, 20 know both Python and Go, and 10 know all three. How many developers know NONE of these three languages?",
     "options": [
       {
         "id": "A",
-        "text": "EADGT"
+        "text": "0"
       },
       {
         "id": "B",
-        "text": "EADHT"
+        "text": "5"
       },
       {
         "id": "C",
-        "text": "EZCGT"
+        "text": "10"
       },
       {
         "id": "D",
-        "text": "EBDGT"
+        "text": "15"
       }
     ],
     "correctOption": "A",
-    "explanation": "Each letter is shifted forward by 2 positions: C->E, L->N, O->Q, U->W, D->F. Thus: C->E, Y->A, B->D, E->G, R->T = EADGT.",
+    "explanation": "Union = 70 + 65 + 55 - (35 + 25 + 20) + 10 = 190 - 80 + 10 = 120. None = 120 - 120 = 0.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.494Z",
-    "updatedAt": "2026-11-18T05:41:47.494Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-log-11",
     "section": "section-1",
     "category": "Logical Reasoning",
-    "topic": "Blood Relations",
-    "difficulty": "Medium",
-    "question": "Pointing to a photograph on the office board, Priya says: \"His father is the only son of my grandfather.\" How is the boy in the photograph related to Priya?",
+    "topic": "Cryptarithmetic",
+    "difficulty": "Hard",
+    "question": "In a base-10 cryptarithmetic puzzle where each letter represents a unique digit (0-9) and leading digits are non-zero: SEND + MORE = MONEY. What is the value of M + O + N + E + Y?",
     "options": [
       {
         "id": "A",
-        "text": "Cousin"
+        "text": "13"
       },
       {
         "id": "B",
-        "text": "Brother"
+        "text": "14"
       },
       {
         "id": "C",
-        "text": "Nephew"
+        "text": "15"
       },
       {
         "id": "D",
-        "text": "Uncle"
+        "text": "16"
       }
     ],
     "correctOption": "B",
-    "explanation": "The only son of Priya's grandfather is Priya's father. The boy's father is Priya's father. Hence, the boy is Priya's brother.",
+    "explanation": "9567 + 1085 = 10652. M=1, O=0, N=6, E=5, Y=2. Sum = 1+0+6+5+2 = 14.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.495Z",
-    "updatedAt": "2026-11-18T05:41:47.495Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-log-12",
     "section": "section-1",
     "category": "Logical Reasoning",
-    "topic": "Direction Sense",
-    "difficulty": "Easy",
-    "question": "A field engineer walks 20 meters North, turns right and walks 30 meters, then turns right again and walks 20 meters. How far and in what direction is the engineer from the starting position?",
-    "options": [
-      {
-        "id": "A",
-        "text": "30 meters East"
-      },
-      {
-        "id": "B",
-        "text": "30 meters West"
-      },
-      {
-        "id": "C",
-        "text": "20 meters East"
-      },
-      {
-        "id": "D",
-        "text": "50 meters North"
-      }
-    ],
-    "correctOption": "A",
-    "explanation": "North 20m, then East 30m, then South 20m returns the engineer to the original latitude, leaving him 30 meters East of the starting point.",
-    "marks": 1,
-    "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.496Z",
-    "updatedAt": "2026-11-18T05:41:47.496Z"
-  },
-  {
-    "_id": "q-log-13",
-    "section": "section-1",
-    "category": "Logical Reasoning",
-    "topic": "Seating Arrangements",
+    "topic": "Syllogism & Deduction",
     "difficulty": "Hard",
-    "question": "Five developers (P, Q, R, S, T) sit in a row facing North. R sits to the immediate right of Q. S sits between P and T. If P sits at the extreme left end and Q is immediately right of T, who sits in the middle?",
-    "options": [
-      {
-        "id": "A",
-        "text": "P"
-      },
-      {
-        "id": "B",
-        "text": "S"
-      },
-      {
-        "id": "C",
-        "text": "T"
-      },
-      {
-        "id": "D",
-        "text": "Q"
-      }
-    ],
-    "correctOption": "C",
-    "explanation": "P is at extreme left (pos 1). S is between P and T, so S is pos 2 and T is pos 3. Q is right of T (pos 4), and R is right of Q (pos 5). Order is P, S, T, Q, R. Middle is T.",
-    "marks": 1,
-    "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.497Z",
-    "updatedAt": "2026-11-18T05:41:47.497Z"
-  },
-  {
-    "_id": "q-log-14",
-    "section": "section-1",
-    "category": "Logical Reasoning",
-    "topic": "Syllogisms",
-    "difficulty": "Medium",
-    "question": "Statements: 1. All microservices are APIs. 2. Some APIs are serverless.\nConclusions:\nI. Some microservices are serverless.\nII. Some APIs are microservices.",
+    "question": "Statements: (1) Only a few microservices are stateless. (2) No stateless service is a monolith. (3) All monoliths are legacy. Conclusions: I. Some microservices are not monoliths. II. All legacy systems being stateless is a possibility.",
     "options": [
       {
         "id": "A",
@@ -437,1022 +373,1086 @@
       },
       {
         "id": "D",
-        "text": "Neither follows"
+        "text": "Neither I nor II follows"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Some microservices are stateless, and no stateless is monolith => those microservices are not monoliths (I follows). Since all monoliths are legacy and no monolith is stateless, some legacy (the monoliths) can never be stateless (II fails).",
+    "marks": 1,
+    "isApproved": true,
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
+  },
+  {
+    "_id": "q-log-13",
+    "section": "section-1",
+    "category": "Logical Reasoning",
+    "topic": "Clock Angle & Gain/Loss",
+    "difficulty": "Hard",
+    "question": "A faulty wall clock gains 6 minutes every hour. It is set right at 12:00 noon on Monday. What is the true time when this faulty clock shows 4:30 AM on Tuesday?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3:00 AM"
+      },
+      {
+        "id": "B",
+        "text": "3:15 AM"
+      },
+      {
+        "id": "C",
+        "text": "2:45 AM"
+      },
+      {
+        "id": "D",
+        "text": "3:30 AM"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Faulty clock moves 66 min per 60 true min (ratio 11:10). Elapsed faulty time from 12 noon Mon to 4:30 AM Tue = 16.5 hours. True elapsed = 16.5 * (10/11) = 15 hours => 12:00 noon + 15 hrs = 3:00 AM Tuesday.",
+    "marks": 1,
+    "isApproved": true,
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
+  },
+  {
+    "_id": "q-log-14",
+    "section": "section-1",
+    "category": "Logical Reasoning",
+    "topic": "Scheduling & Constraints",
+    "difficulty": "Hard",
+    "question": "Five deployments (P, Q, R, S, T) run sequentially on 5 days (Mon-Fri). R must run before P with exactly one deployment between them. Q cannot run on Mon or Fri. T must run immediately after S. If Q runs on Tuesday, which deployment MUST run on Friday?",
+    "options": [
+      {
+        "id": "A",
+        "text": "P"
+      },
+      {
+        "id": "B",
+        "text": "T"
+      },
+      {
+        "id": "C",
+        "text": "S"
+      },
+      {
+        "id": "D",
+        "text": "R"
       }
     ],
     "correctOption": "B",
-    "explanation": "Since all microservices are APIs, the converse \"some APIs are microservices\" is always true (Conclusion II). Conclusion I is possible but not necessarily guaranteed.",
+    "explanation": "Tue=Q. For R_P (gap 1), only Mon & Wed work (since Tue is Q and Thu-Fri have no gap-1). So R=Mon, P=Wed. Remaining Thu & Fri must hold S then T => S=Thu, T=Fri.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.498Z",
-    "updatedAt": "2026-11-18T05:41:47.498Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-log-15",
     "section": "section-1",
     "category": "Logical Reasoning",
-    "topic": "Pattern Recognition",
-    "difficulty": "Medium",
-    "question": "Complete the analogy:\nAlgorithm : Efficiency :: Architecture : ?",
+    "topic": "Data Sufficiency",
+    "difficulty": "Hard",
+    "question": "What is the two-digit integer N? Statement I: The product of its digits is 12. Statement II: Reversing the digits of N increases the number by 36.",
     "options": [
       {
         "id": "A",
-        "text": "Scalability"
+        "text": "Statement I alone is sufficient"
       },
       {
         "id": "B",
-        "text": "Syntax"
+        "text": "Statement II alone is sufficient"
       },
       {
         "id": "C",
-        "text": "Variable"
+        "text": "Both Statements I and II together are necessary"
       },
       {
         "id": "D",
-        "text": "Compiler"
+        "text": "Even both together are not sufficient"
       }
     ],
-    "correctOption": "A",
-    "explanation": "Just as the primary quality metric of an algorithm is its efficiency (time/space complexity), the hallmark quality attribute of enterprise software architecture is scalability.",
+    "correctOption": "C",
+    "explanation": "From I: pairs (2,6), (6,2), (3,4), (4,3). From II: (10b+a)-(10a+b)=36 => b-a=4. Combining both uniquely yields a=2, b=6 => N=26.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.500Z",
-    "updatedAt": "2026-11-18T05:41:47.500Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-comm-01",
     "section": "section-2",
-    "category": "English Grammar",
-    "topic": "Subject-Verb Agreement",
-    "difficulty": "Easy",
-    "question": "Select the grammatically correct sentence:",
+    "category": "Communication",
+    "topic": "Subjunctive & Grammar",
+    "difficulty": "Hard",
+    "question": "Identify the grammatically impeccable sentence:",
     "options": [
       {
         "id": "A",
-        "text": "Neither the team lead nor the developers was present at the scrum meeting."
+        "text": "Had the architect anticipated the traffic surge, the database cluster would not have buckled under load."
       },
       {
         "id": "B",
-        "text": "Neither the team lead nor the developers were present at the scrum meeting."
+        "text": "Had the architect anticipated the traffic surge, the database cluster would not buckle under load."
       },
       {
         "id": "C",
-        "text": "Neither the team lead nor the developers is present at the scrum meeting."
+        "text": "If the architect would have anticipated the traffic surge, the database cluster had not buckled."
       },
       {
         "id": "D",
-        "text": "Neither the team lead nor the developers are been present at the scrum meeting."
+        "text": "Were the architect anticipated the traffic surge, the database cluster would not have buckled."
       }
     ],
-    "correctOption": "B",
-    "explanation": "When subjects are connected by \"neither... nor\", the verb agrees with the closer subject (\"developers\" = plural, so \"were\").",
+    "correctOption": "A",
+    "explanation": "Third conditional inversion (\"Had + subject + past participle\") requires \"would not have + past participle\" in the main clause.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.501Z",
-    "updatedAt": "2026-11-18T05:41:47.501Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-comm-02",
     "section": "section-2",
-    "category": "English Grammar",
-    "topic": "Tenses & Conditionals",
-    "difficulty": "Medium",
-    "question": "If the QA team _______ the build earlier, the production release would have succeeded on time.",
+    "category": "Communication",
+    "topic": "Critical Reasoning",
+    "difficulty": "Hard",
+    "question": "A SaaS firm observed that teams using its AI code-review bot merged PRs 30% faster, yet post-release incidents rose by 18%. Which of the following, if true, best resolves this apparent paradox?",
     "options": [
       {
         "id": "A",
-        "text": "approved"
+        "text": "The AI bot catches syntax errors quickly, prompting human reviewers to rubber-stamp complex architectural changes without scrutiny."
       },
       {
         "id": "B",
-        "text": "had approved"
+        "text": "The SaaS firm hired 10% more junior engineers in the preceding fiscal year."
       },
       {
         "id": "C",
-        "text": "would approve"
+        "text": "Competitor platforms also experienced a similar uptick in release velocity."
       },
       {
         "id": "D",
-        "text": "has approved"
+        "text": "Developers spent less time writing unit tests before opening pull requests."
       }
     ],
-    "correctOption": "B",
-    "explanation": "Third conditional structure: \"If + past perfect (had approved)... would have + past participle\".",
+    "correctOption": "A",
+    "explanation": "Option A directly explains both why PRs merge faster (bot handles surface checks) AND why incidents rise (humans skip deep architectural review).",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.503Z",
-    "updatedAt": "2026-11-18T05:41:47.503Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-comm-03",
     "section": "section-2",
-    "category": "English Grammar",
-    "topic": "Prepositions",
-    "difficulty": "Easy",
-    "question": "The engineering director congratulated the engineering squad _______ delivering the mission-critical update ahead of schedule.",
+    "category": "Communication",
+    "topic": "Advanced Vocabulary",
+    "difficulty": "Hard",
+    "question": "Choose the pair of words that best completes the sentence: \"Far from being _____, the post-mortem report offered a _____ critique of every systemic failure in the deployment pipeline.\"",
     "options": [
       {
         "id": "A",
-        "text": "for"
+        "text": "perfunctory ... trenchant"
       },
       {
         "id": "B",
-        "text": "on"
+        "text": "exhaustive ... superficial"
       },
       {
         "id": "C",
-        "text": "at"
+        "text": "candid ... evasive"
       },
       {
         "id": "D",
-        "text": "with"
+        "text": "scrupulous ... banal"
       }
     ],
-    "correctOption": "B",
-    "explanation": "The verb \"congratulate\" takes the preposition \"on\" (congratulate someone on something).",
+    "correctOption": "A",
+    "explanation": "\"Far from being perfunctory (superficial/hasty), it offered a trenchant (incisive/vigorous) critique\" creates the required contrast.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.505Z",
-    "updatedAt": "2026-11-18T05:41:47.505Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-comm-04",
     "section": "section-2",
-    "category": "English Grammar",
-    "topic": "Sentence Correction",
+    "category": "Communication",
+    "topic": "Parallelism & Syntax",
     "difficulty": "Hard",
-    "question": "Identify the part of the sentence containing an error: \"Despite of (A) the severe latency spikes (B), the database cluster (C) handled every concurrent transaction (D).\"",
+    "question": "Select the sentence that maintains strict parallel structure and avoids misplaced modifiers:",
     "options": [
       {
         "id": "A",
-        "text": "Part (A)"
+        "text": "To optimize latency, engineers must profile hot paths, eliminate redundant queries, and cache immutable responses."
       },
       {
         "id": "B",
-        "text": "Part (B)"
+        "text": "To optimize latency, hot paths must be profiled by engineers, eliminating redundant queries, and caching immutable responses."
       },
       {
         "id": "C",
-        "text": "Part (C)"
+        "text": "Engineers, to optimize latency, must profile hot paths, eliminating redundant queries, and to cache immutable responses."
       },
       {
         "id": "D",
-        "text": "Part (D)"
+        "text": "Optimizing latency requires profiling hot paths, to eliminate redundant queries, and immutable responses being cached."
       }
     ],
     "correctOption": "A",
-    "explanation": "\"Despite\" does not take \"of\". It should be either \"Despite the severe latency spikes\" or \"In spite of the severe latency spikes\".",
+    "explanation": "Option A uses three parallel bare infinitives (\"profile\", \"eliminate\", \"cache\") governed by \"must\", with \"engineers\" as the clear subject.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.506Z",
-    "updatedAt": "2026-11-18T05:41:47.506Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-comm-05",
     "section": "section-2",
-    "category": "Vocabulary",
-    "topic": "Synonyms & Technical Context",
-    "difficulty": "Medium",
-    "question": "What is the closest synonym for the word \"PRAGMATIC\" in professional software delivery?",
+    "category": "Communication",
+    "topic": "Reading Comprehension (Inference)",
+    "difficulty": "Hard",
+    "question": "Passage: \"While deterministic finite automata excel at lexical scanning, their inability to maintain unbounded nested state renders them inadequate for parsing arbitrary context-free grammars.\" What can be strictly inferred?",
     "options": [
       {
         "id": "A",
-        "text": "Idealistic"
+        "text": "Parsing arbitrary context-free grammars requires a mechanism capable of tracking unbounded nested state."
       },
       {
         "id": "B",
-        "text": "Practical"
+        "text": "Deterministic finite automata are obsolete in modern compiler frontends."
       },
       {
         "id": "C",
-        "text": "Rigid"
+        "text": "Lexical scanning always requires context-free grammar parsing."
       },
       {
         "id": "D",
-        "text": "Hesitant"
+        "text": "Context-free grammars cannot be parsed by any computational model."
       }
     ],
-    "correctOption": "B",
-    "explanation": "\"Pragmatic\" means dealing with matters in a sensible, realistic, and practical manner rather than theoretical.",
+    "correctOption": "A",
+    "explanation": "The passage states DFAs fail at CFG parsing specifically because they lack unbounded nested state, directly implying CFG parsing requires it.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.507Z",
-    "updatedAt": "2026-11-18T05:41:47.507Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-comm-06",
     "section": "section-2",
-    "category": "Vocabulary",
-    "topic": "Antonyms",
-    "difficulty": "Medium",
-    "question": "Select the word most opposite in meaning to \"TRANSIENT\" when describing system failures:",
+    "category": "Communication",
+    "topic": "Logical Fallacy",
+    "difficulty": "Hard",
+    "question": "Manager: \"Every outage this quarter happened after we migrated to Kubernetes; therefore, Kubernetes is inherently unstable.\" Which fallacy does this argument commit?",
     "options": [
       {
         "id": "A",
-        "text": "Fleeting"
+        "text": "Post hoc ergo propter hoc (confusing temporal sequence with causation)"
       },
       {
         "id": "B",
-        "text": "Permanent"
+        "text": "Ad hominem (attacking the person rather than the argument)"
       },
       {
         "id": "C",
-        "text": "Ephemeral"
+        "text": "Straw man (misrepresenting an opponent’s position)"
       },
       {
         "id": "D",
-        "text": "Sporadic"
+        "text": "Circular reasoning (assuming the conclusion in the premise)"
       }
     ],
-    "correctOption": "B",
-    "explanation": "\"Transient\" means lasting only for a short time. Its direct opposite is \"Permanent\".",
+    "correctOption": "A",
+    "explanation": "Assuming B caused A merely because A happened after B is the classic post hoc ergo propter hoc fallacy.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.509Z",
-    "updatedAt": "2026-11-18T05:41:47.509Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-comm-07",
     "section": "section-2",
-    "category": "Vocabulary",
-    "topic": "Idioms & Workplace Phrases",
-    "difficulty": "Easy",
-    "question": "What does the phrase \"bring to the table\" mean in a client pitch meeting?",
+    "category": "Communication",
+    "topic": "Sentence Correction (Pronoun Case)",
+    "difficulty": "Hard",
+    "question": "Which sentence uses the correct relative pronoun and subject-verb agreement?",
     "options": [
       {
         "id": "A",
-        "text": "To serve meals during lunch"
+        "text": "She is one of those engineers who consistently deliver fault-tolerant code under tight deadlines."
       },
       {
         "id": "B",
-        "text": "To contribute useful skills, value, or assets"
+        "text": "She is one of those engineers whom consistently delivers fault-tolerant code under tight deadlines."
       },
       {
         "id": "C",
-        "text": "To postpone a business proposal"
+        "text": "She is one of those engineers who consistently delivers fault-tolerant code under tight deadlines."
       },
       {
         "id": "D",
-        "text": "To demand immediate concessions"
+        "text": "She is one of those engineers which consistently deliver fault-tolerant code under tight deadlines."
       }
     ],
-    "correctOption": "B",
-    "explanation": "To \"bring to the table\" is a standard professional idiom meaning to provide a beneficial asset, skill, or negotiation value.",
+    "correctOption": "A",
+    "explanation": "In \"one of those [plural noun] who...\", the antecedent of \"who\" is the plural \"engineers\", so the verb must be plural (\"deliver\").",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.510Z",
-    "updatedAt": "2026-11-18T05:41:47.510Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-comm-08",
     "section": "section-2",
-    "category": "Reading Comprehension",
-    "topic": "Technical Passage - Main Idea",
-    "difficulty": "Medium",
-    "question": "Read the excerpt:\n\"At Inzovate Technologies, asynchronous communication is prized not as a convenience, but as an operational necessity. It allows software architects to achieve uninterrupted deep focus while providing geographically distributed teams the autonomy to document design decisions transparently.\"\n\nWhat is the primary thesis of the excerpt?",
+    "category": "Communication",
+    "topic": "Para-Jumbles",
+    "difficulty": "Hard",
+    "question": "Arrange sentences P, Q, R, S into a coherent paragraph: P: Consequently, eventual consistency models gained traction in distributed stores. Q: Traditional ACID transactions struggled to scale across geographically partitioned nodes. R: Rather than sacrificing availability during network splits, architects accepted temporary staleness. S: This trade-off is formalized by Brewer’s CAP theorem.",
     "options": [
       {
         "id": "A",
-        "text": "Asynchronous communication is an informal preference with low documentation overhead."
+        "text": "Q-S-R-P"
       },
       {
         "id": "B",
-        "text": "Asynchronous communication fosters deep focus and transparent collaboration across distributed teams."
+        "text": "Q-R-S-P"
       },
       {
         "id": "C",
-        "text": "Remote engineering teams should completely eliminate live team discussions."
+        "text": "S-Q-P-R"
       },
       {
         "id": "D",
-        "text": "Software architects require continuous verbal syncs to complete architectural diagrams."
+        "text": "R-Q-S-P"
       }
     ],
-    "correctOption": "B",
-    "explanation": "The passage explicitly states that asynchronous communication facilitates uninterrupted deep focus and transparent documentation across distributed teams.",
+    "correctOption": "A",
+    "explanation": "Q introduces the problem; S names the theorem formalizing the trade-off (\"This trade-off\"); R explains the architectural choice; P gives the consequence.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.511Z",
-    "updatedAt": "2026-11-18T05:41:47.511Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-comm-09",
     "section": "section-2",
-    "category": "Reading Comprehension",
-    "topic": "Inference",
+    "category": "Communication",
+    "topic": "Precise Word Choice",
     "difficulty": "Hard",
-    "question": "Based on the excerpt in Question 8, which outcome would Inzovate Technologies leadership most likely discourage?",
+    "question": "Which word is closest in meaning to \"obfuscate\" in the context of software security?",
     "options": [
       {
         "id": "A",
-        "text": "Documenting architectural decisions in a shared Git repository."
+        "text": "Deliberately render obscure or unintelligible"
       },
       {
         "id": "B",
-        "text": "Mandating unscheduled, repetitive voice meetings that interrupt developer concentration."
+        "text": "Authenticate via cryptographic signature"
       },
       {
         "id": "C",
-        "text": "Providing engineers flexibility to review pull requests at their scheduled rhythm."
+        "text": "Optimize binary execution speed"
       },
       {
         "id": "D",
-        "text": "Allowing team members in different time zones to respond within reasonable SLAs."
+        "text": "Eliminate dead code paths"
       }
     ],
-    "correctOption": "B",
-    "explanation": "Unscheduled ad-hoc interruptions directly contradict the stated goal of \"uninterrupted deep focus\".",
+    "correctOption": "A",
+    "explanation": "To obfuscate means to make code or meaning intentionally obscure, unclear, or unintelligible to reverse-engineers.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.512Z",
-    "updatedAt": "2026-11-18T05:41:47.512Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-comm-10",
     "section": "section-2",
-    "category": "Reading Comprehension",
-    "topic": "Vocabulary in Context",
-    "difficulty": "Easy",
-    "question": "In the excerpt in Question 8, the word \"autonomy\" most closely refers to:",
+    "category": "Communication",
+    "topic": "Executive Tone & Diplomacy",
+    "difficulty": "Hard",
+    "question": "A client demands a high-risk schema migration without downtime testing. Which response best balances firmness, professionalism, and risk transparency?",
     "options": [
       {
         "id": "A",
-        "text": "Strict micro-management"
+        "text": "We understand the urgency of your launch; however, executing an untested schema migration on production carries a high risk of data lockup. We recommend a 2-hour staging rehearsal tonight so we can deploy safely tomorrow."
       },
       {
         "id": "B",
-        "text": "Independence and self-governance"
+        "text": "That is completely impossible and irresponsible; our engineering policy strictly forbids deploying without staging sign-off."
       },
       {
         "id": "C",
-        "text": "Technological isolation"
+        "text": "We will run it directly in production right away as requested, though you will be responsible if any tables corrupt."
       },
       {
         "id": "D",
-        "text": "Financial compensation"
+        "text": "Please raise a Jira ticket for the DBA team and wait 5 business days for an evaluation."
       }
     ],
-    "correctOption": "B",
-    "explanation": "Autonomy in a workplace context denotes freedom, self-direction, and operational independence.",
+    "correctOption": "A",
+    "explanation": "Option A acknowledges urgency, clearly states the technical risk without blaming, and offers an actionable, safe alternative.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.514Z",
-    "updatedAt": "2026-11-18T05:41:47.514Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-comm-11",
     "section": "section-2",
-    "category": "Situational Communication",
-    "topic": "Handling Project Delays",
-    "difficulty": "Medium",
-    "question": "You discover that an unexpected third-party API outage will delay your sprint deliverable by 2 days. What is the most professional immediate course of action?",
+    "category": "Communication",
+    "topic": "Prepositional Idioms",
+    "difficulty": "Hard",
+    "question": "Choose the sentence with completely accurate idiomatic prepositions:",
     "options": [
       {
         "id": "A",
-        "text": "Wait until the sprint demo meeting and explain why it was not your fault."
+        "text": "The new caching layer is compatible with legacy clients, yet distinct from the session store, and impervious to cache-stampede attacks."
       },
       {
         "id": "B",
-        "text": "Silently work overnight without informing your team lead or stakeholders."
+        "text": "The new caching layer is compatible to legacy clients, yet distinct with the session store, and impervious against cache-stampede attacks."
       },
       {
         "id": "C",
-        "text": "Proactively inform your engineering lead and project manager with the root cause, revised timeline, and proposed mitigation."
+        "text": "The new caching layer is compatible for legacy clients, yet distinct to the session store, and impervious of cache-stampede attacks."
       },
       {
         "id": "D",
-        "text": "Mark the sprint ticket as completed and fix the bug in the next cycle."
+        "text": "The new caching layer is compatible with legacy clients, yet distinct to the session store, and impervious for cache-stampede attacks."
       }
     ],
-    "correctOption": "C",
-    "explanation": "Enterprise professionalism requires proactive, transparent communication explaining the blocker, impacted timeline, and mitigation strategy immediately.",
+    "correctOption": "A",
+    "explanation": "Standard idioms: \"compatible with\", \"distinct from\", and \"impervious to\".",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.515Z",
-    "updatedAt": "2026-11-18T05:41:47.515Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-comm-12",
     "section": "section-2",
-    "category": "Situational Communication",
-    "topic": "Constructive Code Review Feedback",
-    "difficulty": "Medium",
-    "question": "During a code review, you notice a junior developer used an inefficient O(N^2) algorithm where a hash map would yield O(N). How should you phrase your comment?",
+    "category": "Communication",
+    "topic": "Strengthening Arguments",
+    "difficulty": "Hard",
+    "question": "Argument: \"Switching our monolith to Go reduced P99 API latency from 420ms to 45ms; therefore, Go is strictly faster than Node.js for all backend workloads.\" Which statement most weakens this conclusion?",
     "options": [
       {
         "id": "A",
-        "text": "\"This code is terrible and will crash production. Rewrite it.\""
+        "text": "During the rewrite, the team also replaced N+1 SQL queries with a single indexed join and added Redis caching."
       },
       {
         "id": "B",
-        "text": "\"Have you ever studied time complexity in college?\""
+        "text": "Go compiles to native machine code whereas Node.js uses the V8 JIT compiler."
       },
       {
         "id": "C",
-        "text": "\"Great start! In this loop, nested traversal causes O(N^2) complexity. Using a Map lookup here can optimize it to O(N). Let's walk through the benchmark together if helpful.\""
+        "text": "Developers reported that Go’s error handling syntax was more verbose."
       },
       {
         "id": "D",
-        "text": "Approve the pull request silently to avoid hurting their feelings."
+        "text": "Memory consumption on the API pods dropped by 35% after the migration."
       }
     ],
-    "correctOption": "C",
-    "explanation": "Professional feedback should be constructive, objective, encouraging, and explain the architectural reason clearly.",
+    "correctOption": "A",
+    "explanation": "Option A introduces a major confounding variable (query optimization + Redis), undercutting the claim that the language switch alone caused the speedup.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.517Z",
-    "updatedAt": "2026-11-18T05:41:47.517Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-comm-13",
     "section": "section-2",
-    "category": "Situational Communication",
-    "topic": "Resolving Team Disagreement",
-    "difficulty": "Medium",
-    "question": "Two senior architects disagree on whether to choose GraphQL or REST for a client microservice. How should the team reach a resolution?",
+    "category": "Communication",
+    "topic": "Subjunctive Mood",
+    "difficulty": "Hard",
+    "question": "Fill in the blank: \"The compliance officer insisted that every production secret _____ rotated immediately following the audit.\"",
     "options": [
       {
         "id": "A",
-        "text": "Let the architect with greater seniority make the decision without debate."
+        "text": "be"
       },
       {
         "id": "B",
-        "text": "Develop an objective evaluation matrix assessing caching, client query complexity, latency, and maintenance costs to guide the architectural decision."
+        "text": "is"
       },
       {
         "id": "C",
-        "text": "Avoid implementing the feature until both architects spontaneously agree."
+        "text": "was"
       },
       {
         "id": "D",
-        "text": "Ask the client to write the code itself."
+        "text": "would be"
       }
     ],
-    "correctOption": "B",
-    "explanation": "Enterprise engineering teams use objective trade-off evaluation matrices (RFCs/ADRs) to resolve architectural choices rationally.",
+    "correctOption": "A",
+    "explanation": "Mandative subjunctive after \"insisted that\" requires the bare infinitive \"be\" regardless of subject or tense.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.519Z",
-    "updatedAt": "2026-11-18T05:41:47.519Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-comm-14",
     "section": "section-2",
-    "category": "Professional Communication",
-    "topic": "Executive Email Subject Lines",
-    "difficulty": "Easy",
-    "question": "Which of the following email subject lines is most appropriate for a high-priority production release update to enterprise clients?",
+    "category": "Communication",
+    "topic": "Conciseness & Redundancy",
+    "difficulty": "Hard",
+    "question": "Which option expresses the idea most concisely without losing meaning or introducing redundancy?",
     "options": [
       {
         "id": "A",
-        "text": "Hey check this out!!"
+        "text": "Because the TLS certificate expired, all external webhook deliveries failed."
       },
       {
         "id": "B",
-        "text": "[IMPORTANT] Inzovate Portal v2.0 Scheduled Maintenance & Feature Release – Nov 25, 2026"
+        "text": "Due to the fact that the TLS certificate had expired, all external webhook deliveries failed to succeed."
       },
       {
         "id": "C",
-        "text": "Server thing tonight"
+        "text": "Owing to the reason that the TLS certificate expired, the result was that all external webhooks failed."
       },
       {
         "id": "D",
-        "text": "PLEASE READ ASAP OR BAD THINGS HAPPEN"
+        "text": "In light of the fact of the TLS certificate’s expiration, external webhook deliveries were unsuccessful failures."
       }
     ],
-    "correctOption": "B",
-    "explanation": "A professional executive subject line must clearly state the organization, context, scope, and specific date/time without sensationalism.",
+    "correctOption": "A",
+    "explanation": "Option A eliminates wordy phrases (\"Due to the fact that\", \"failed to succeed\", \"unsuccessful failures\").",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.521Z",
-    "updatedAt": "2026-11-18T05:41:47.521Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-comm-15",
     "section": "section-2",
-    "category": "Professional Communication",
-    "topic": "Client Escalation Etiquette",
-    "difficulty": "Medium",
-    "question": "An enterprise client expresses frustration regarding a brief downtime during business hours. What should the opening sentence of your written acknowledgment convey?",
+    "category": "Communication",
+    "topic": "Contextual Antonym",
+    "difficulty": "Hard",
+    "question": "In \"The engineer gave an equivocal answer regarding the SLA breach,\" what is the most precise antonym of \"equivocal\"?",
     "options": [
       {
         "id": "A",
-        "text": "Our cloud provider had a glitch, so our team is completely blameless."
+        "text": "Unequivocal"
       },
       {
         "id": "B",
-        "text": "You should have read our SLA terms before contacting us."
+        "text": "Ambiguous"
       },
       {
         "id": "C",
-        "text": "Thank you for bringing this to our attention; we understand the disruption this caused to your operations and are actively investigating with top priority."
+        "text": "Verbose"
       },
       {
         "id": "D",
-        "text": "Downtimes are normal in tech, please be patient."
+        "text": "Speculative"
       }
     ],
-    "correctOption": "C",
-    "explanation": "Professional client communications lead with empathy, validation of the business impact, and an immediate assurance of prioritized remediation.",
+    "correctOption": "A",
+    "explanation": "Equivocal means open to multiple interpretations / intentionally vague; its exact antonym is unequivocal (leaving no doubt).",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.522Z",
-    "updatedAt": "2026-11-18T05:41:47.522Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-sd-01",
     "section": "section-3",
     "roleId": "role-soft-dev",
-    "category": "Data Structures",
-    "topic": "Time Complexity",
-    "difficulty": "Easy",
-    "question": "What is the average and worst-case time complexity of searching an element in a balanced Binary Search Tree (AVL / Red-Black Tree)?",
+    "category": "Algorithms & Complexity",
+    "topic": "Amortized & Graph Complexity",
+    "difficulty": "Hard",
+    "question": "What is the tight worst-case time complexity of Tarjan’s Strongly Connected Components (SCC) algorithm on a directed graph with V vertices and E edges using adjacency lists?",
     "options": [
       {
         "id": "A",
-        "text": "Average: O(1), Worst: O(N)"
+        "text": "O(V + E)"
       },
       {
         "id": "B",
-        "text": "Average: O(log N), Worst: O(log N)"
+        "text": "O(V * log V + E)"
       },
       {
         "id": "C",
-        "text": "Average: O(N), Worst: O(N log N)"
+        "text": "O(V * E)"
       },
       {
         "id": "D",
-        "text": "Average: O(log N), Worst: O(N)"
+        "text": "O((V + E) * log V)"
       }
     ],
-    "correctOption": "B",
-    "explanation": "In a self-balancing binary search tree, tree height is strictly maintained at O(log N), ensuring search is O(log N) in both average and worst cases.",
+    "correctOption": "A",
+    "explanation": "Tarjan’s SCC performs a single DFS pass maintaining discovery times, low-link values, and a stack in O(V + E) time.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.524Z",
-    "updatedAt": "2026-11-18T05:41:47.524Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-sd-02",
     "section": "section-3",
     "roleId": "role-soft-dev",
-    "category": "OOP Concepts",
-    "topic": "Polymorphism",
-    "difficulty": "Easy",
-    "question": "Which of the following best exemplifies dynamic (runtime) polymorphism in object-oriented programming?",
+    "category": "JavaScript Runtime",
+    "topic": "Event Loop & Microtasks",
+    "difficulty": "Hard",
+    "question": "What is the exact console output order of:\nconsole.log(\"1\");\nsetTimeout(() => console.log(\"2\"), 0);\nPromise.resolve().then(() => { console.log(\"3\"); Promise.resolve().then(() => console.log(\"4\")); });\nqueueMicrotask(() => console.log(\"5\"));\nconsole.log(\"6\");",
     "options": [
       {
         "id": "A",
-        "text": "Method overloading within the same class"
+        "text": "1, 6, 3, 5, 4, 2"
       },
       {
         "id": "B",
-        "text": "Operator overloading"
+        "text": "1, 6, 3, 4, 5, 2"
       },
       {
         "id": "C",
-        "text": "Method overriding through virtual functions or inheritance"
+        "text": "1, 6, 5, 3, 4, 2"
       },
       {
         "id": "D",
-        "text": "Compile-time macro expansion"
+        "text": "1, 3, 5, 4, 6, 2"
       }
     ],
-    "correctOption": "C",
-    "explanation": "Method overriding allows a subclass to provide a specific implementation of a method declared in its parent class, resolved dynamically at runtime via a vtable.",
+    "correctOption": "A",
+    "explanation": "Sync: 1, 6. Microtask queue FIFO: Promise.then logs 3 and enqueues 4; next microtask logs 5; then newly enqueued 4 runs; finally macrotask setTimeout logs 2.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.525Z",
-    "updatedAt": "2026-11-18T05:41:47.525Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-sd-03",
     "section": "section-3",
     "roleId": "role-soft-dev",
-    "category": "Database Management",
-    "topic": "SQL Joins & Indexing",
-    "difficulty": "Medium",
-    "question": "Consider an SQL query filtering on a table with 5 million rows: `SELECT * FROM orders WHERE status = \"SHIPPED\" AND order_date >= \"2026-01-01\"`. What composite index provides optimal performance?",
+    "category": "Databases & Concurrency",
+    "topic": "MVCC & Isolation Levels",
+    "difficulty": "Hard",
+    "question": "In PostgreSQL MVCC, which anomaly can STILL occur under REPEATABLE READ (Snapshot Isolation) that is strictly prevented only by SERIALIZABLE (SSI)?",
     "options": [
       {
         "id": "A",
-        "text": "Index on (order_date, status)"
+        "text": "Write Skew"
       },
       {
         "id": "B",
-        "text": "Index on (status, order_date)"
+        "text": "Dirty Read"
       },
       {
         "id": "C",
-        "text": "Separate single-column index on status only"
+        "text": "Non-Repeatable Read"
       },
       {
         "id": "D",
-        "text": "Clustered index on order_id only"
+        "text": "Lost Update on the same row"
       }
     ],
-    "correctOption": "B",
-    "explanation": "Rule of composite indexes: Equality predicates (`status = \"SHIPPED\"`) must precede range predicates (`order_date >= ...`) for the B-Tree index to be fully traversable.",
+    "correctOption": "A",
+    "explanation": "Snapshot Isolation prevents dirty reads, non-repeatable reads, and same-row lost updates, but two concurrent transactions reading overlapping sets and writing disjoint rows can still cause Write Skew.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.527Z",
-    "updatedAt": "2026-11-18T05:41:47.527Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-sd-04",
     "section": "section-3",
     "roleId": "role-soft-dev",
-    "category": "Algorithms",
-    "topic": "Graph Traversal",
-    "difficulty": "Medium",
-    "question": "Which graph traversal algorithm guarantees finding the shortest path in an unweighted directed graph with minimal complexity?",
+    "category": "Distributed Systems",
+    "topic": "Consensus (Raft / Paxos)",
+    "difficulty": "Hard",
+    "question": "In a 5-node Raft consensus cluster, what is the maximum number of simultaneous node failures the cluster can tolerate while still electing a leader and committing new log entries?",
     "options": [
       {
         "id": "A",
-        "text": "Depth First Search (DFS)"
+        "text": "2"
       },
       {
         "id": "B",
-        "text": "Breadth First Search (BFS)"
+        "text": "1"
       },
       {
         "id": "C",
-        "text": "Bellman-Ford Algorithm"
+        "text": "3"
       },
       {
         "id": "D",
-        "text": "Kruskal’s Algorithm"
+        "text": "4"
       }
     ],
-    "correctOption": "B",
-    "explanation": "BFS explores vertices layer by layer in increasing distance from the source, guaranteeing shortest path in O(V + E) on unweighted graphs.",
+    "correctOption": "A",
+    "explanation": "Raft requires a strict majority quorum of floor(N/2) + 1 = 3 out of 5 nodes, so at most 5 - 3 = 2 nodes may fail.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.528Z",
-    "updatedAt": "2026-11-18T05:41:47.528Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-sd-05",
     "section": "section-3",
     "roleId": "role-soft-dev",
-    "category": "System Design",
-    "topic": "ACID Properties",
-    "difficulty": "Medium",
-    "question": "In relational database transactions, which ACID property guarantees that concurrent transactions do not interfere with each other's intermediate data states?",
+    "category": "Operating Systems",
+    "topic": "Virtual Memory & Page Replacement",
+    "difficulty": "Hard",
+    "question": "Which page replacement algorithm can suffer from Belady’s Anomaly (where increasing the number of physical page frames actually INCREASES the number of page faults)?",
     "options": [
       {
         "id": "A",
-        "text": "Atomicity"
+        "text": "FIFO (First-In, First-Out)"
       },
       {
         "id": "B",
-        "text": "Consistency"
+        "text": "LRU (Least Recently Used)"
       },
       {
         "id": "C",
-        "text": "Isolation"
+        "text": "Optimal (Belady’s MIN)"
       },
       {
         "id": "D",
-        "text": "Durability"
+        "text": "LFU with stack property"
       }
     ],
-    "correctOption": "C",
-    "explanation": "Isolation ensures concurrent execution of transactions leaves the database in the same state as if transactions were executed serially.",
+    "correctOption": "A",
+    "explanation": "FIFO is not a stack algorithm and can exhibit Belady’s Anomaly; LRU and Optimal satisfy the inclusion/stack property and never do.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.529Z",
-    "updatedAt": "2026-11-18T05:41:47.529Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-sd-06",
     "section": "section-3",
     "roleId": "role-soft-dev",
-    "category": "Software Architecture",
-    "topic": "REST Principles",
-    "difficulty": "Easy",
-    "question": "Which HTTP method should be used for updating a resource such that multiple identical requests produce the exact same server state (idempotent full replacement)?",
+    "category": "Data Structures",
+    "topic": "Disjoint Set Union (DSU)",
+    "difficulty": "Hard",
+    "question": "When Disjoint Set Union (Union-Find) is implemented with BOTH Union by Rank and Path Compression, what is the amortized time complexity per operation over M operations on N elements?",
     "options": [
       {
         "id": "A",
-        "text": "POST"
+        "text": "O(alpha(N)) where alpha is the inverse Ackermann function"
       },
       {
         "id": "B",
-        "text": "PUT"
+        "text": "O(log N)"
       },
       {
         "id": "C",
-        "text": "PATCH"
+        "text": "O(log* N) strictly worse than log N"
       },
       {
         "id": "D",
-        "text": "CONNECT"
+        "text": "O(1) worst-case per single operation"
       }
     ],
-    "correctOption": "B",
-    "explanation": "HTTP PUT is idempotent and defined to replace the target resource in its entirety.",
+    "correctOption": "A",
+    "explanation": "Combining Union by Rank and Path Compression yields O(alpha(N)) amortized time per operation (Tarjan 1975).",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.530Z",
-    "updatedAt": "2026-11-18T05:41:47.530Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-sd-07",
     "section": "section-3",
     "roleId": "role-soft-dev",
-    "category": "Memory Management",
-    "topic": "Stack vs Heap",
-    "difficulty": "Medium",
-    "question": "Where are local primitive variables and function call activation frames stored during program execution?",
+    "category": "Networking & Security",
+    "topic": "TLS 1.3 & Cryptography",
+    "difficulty": "Hard",
+    "question": "Why did TLS 1.3 permanently remove static RSA key exchange in favor of Ephemeral Diffie-Hellman (ECDHE / DHE)?",
     "options": [
       {
         "id": "A",
-        "text": "Heap Memory"
+        "text": "Static RSA lacks Perfect Forward Secrecy (PFS): if the server’s private key leaks later, all previously recorded traffic can be decrypted."
       },
       {
         "id": "B",
-        "text": "Call Stack"
+        "text": "Static RSA cannot verify X.509 server certificates."
       },
       {
         "id": "C",
-        "text": "Global Static Segment"
+        "text": "ECDHE eliminates the need for symmetric encryption after the handshake."
       },
       {
         "id": "D",
-        "text": "Disk Cache"
+        "text": "RSA signatures are vulnerable to birthday attacks on 128-bit blocks."
       }
     ],
-    "correctOption": "B",
-    "explanation": "The call stack holds stack frames consisting of local variables, parameters, and return addresses allocated and deallocated in LIFO order.",
+    "correctOption": "A",
+    "explanation": "Ephemeral Diffie-Hellman generates per-session ephemeral keys, ensuring Perfect Forward Secrecy even if the long-term server key is compromised later.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.532Z",
-    "updatedAt": "2026-11-18T05:41:47.532Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-sd-08",
     "section": "section-3",
     "roleId": "role-soft-dev",
-    "category": "Data Structures",
-    "topic": "Hash Collisions",
-    "difficulty": "Medium",
-    "question": "What technique resolves hash table collisions by storing collided elements in an auxiliary linked list or tree attached to each bucket index?",
+    "category": "Dynamic Programming",
+    "topic": "Space & State Optimization",
+    "difficulty": "Hard",
+    "question": "When solving the 0/1 Knapsack problem with N items and capacity W using a 1D DP array dp[0..W], why MUST the inner capacity loop iterate backwards (from W down to weight[i])?",
     "options": [
       {
         "id": "A",
-        "text": "Linear Probing"
+        "text": "To prevent reusing the same item multiple times within the same iteration (which would turn 0/1 Knapsack into Unbounded Knapsack)."
       },
       {
         "id": "B",
-        "text": "Quadratic Probing"
+        "text": "To improve CPU L1 cache spatial locality."
       },
       {
         "id": "C",
-        "text": "Separate Chaining"
+        "text": "Because weights are sorted in descending order."
       },
       {
         "id": "D",
-        "text": "Double Hashing"
+        "text": "To avoid integer overflow in prefix sums."
       }
     ],
-    "correctOption": "C",
-    "explanation": "Separate chaining stores collided entries in a secondary data structure (such as a linked list or red-black tree as in Java HashMap) at that bucket index.",
+    "correctOption": "A",
+    "explanation": "Iterating forward reads already-updated values from the current item’s row, allowing multiple copies of item i (unbounded). Backward iteration reads only from row i-1.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.533Z",
-    "updatedAt": "2026-11-18T05:41:47.533Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-sd-09",
     "section": "section-3",
     "roleId": "role-soft-dev",
-    "category": "Debugging & Code Inspection",
-    "topic": "Memory Leak Detection",
+    "category": "Concurrency & Memory",
+    "topic": "Lock-Free Programming",
     "difficulty": "Hard",
-    "question": "In a high-throughput Java or Node.js service, what is the most common cause of memory leak despite garbage collection?",
+    "question": "In lock-free concurrent data structures using Compare-And-Swap (CAS), what is the \"ABA problem\"?",
     "options": [
       {
         "id": "A",
-        "text": "Allocating variables inside short-lived function blocks"
+        "text": "A thread reads value A, another thread changes it to B and back to A, causing the first thread’s CAS to falsely succeed despite hidden structural changes."
       },
       {
         "id": "B",
-        "text": "Unclosed event listeners or retaining object references in static collections/caches"
+        "text": "Two threads acquire locks A and B in opposite orders, causing deadlock."
       },
       {
         "id": "C",
-        "text": "Using JSON.stringify on small payloads"
+        "text": "A thread starves because CAS spins indefinitely under contention."
       },
       {
         "id": "D",
-        "text": "Calling console.log during debugging"
+        "text": "CPU cache lines ping-pong between cores A and B (false sharing)."
       }
     ],
-    "correctOption": "B",
-    "explanation": "Garbage collectors cannot reclaim objects that are still reachable via root references (such as static collections, global registries, or unremoved event listeners).",
+    "correctOption": "A",
+    "explanation": "CAS checks value equality only; if a pointer/value changes A -> B -> A (e.g., freed and reallocated node), CAS succeeds erroneously unless version/epoch tags are used.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.535Z",
-    "updatedAt": "2026-11-18T05:41:47.535Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-sd-10",
     "section": "section-3",
     "roleId": "role-soft-dev",
-    "category": "Software Design Patterns",
-    "topic": "Singleton vs Factory",
-    "difficulty": "Easy",
-    "question": "Which design pattern is best suited for centralizing the instantiation logic of various notification channels (Email, SMS, Slack) based on a parameter?",
+    "category": "Database Indexing",
+    "topic": "B+ Trees vs LSM Trees",
+    "difficulty": "Hard",
+    "question": "Why do write-heavy storage engines (like RocksDB and Cassandra) use LSM-Trees (Log-Structured Merge Trees) instead of B+ Trees?",
     "options": [
       {
         "id": "A",
-        "text": "Factory Pattern"
+        "text": "LSM-Trees convert random disk writes into sequential append-only MemTable/SSTable flushes, maximizing write throughput."
       },
       {
         "id": "B",
-        "text": "Singleton Pattern"
+        "text": "LSM-Trees guarantee O(1) worst-case point lookups without Bloom filters."
       },
       {
         "id": "C",
-        "text": "Observer Pattern"
+        "text": "LSM-Trees eliminate write amplification and background compaction completely."
       },
       {
         "id": "D",
-        "text": "Adapter Pattern"
+        "text": "B+ Trees cannot support range scans."
       }
     ],
     "correctOption": "A",
-    "explanation": "The Factory Pattern defines an interface for creating objects while letting subclasses or factory methods determine which exact class to instantiate.",
+    "explanation": "B+ Trees do random in-place page writes; LSM-Trees buffer writes in memory (MemTable) and flush sequentially to immutable SSTables.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.537Z",
-    "updatedAt": "2026-11-18T05:41:47.537Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-sd-11",
     "section": "section-3",
     "roleId": "role-soft-dev",
-    "category": "Web Security",
-    "topic": "SQL Injection Prevention",
-    "difficulty": "Easy",
-    "question": "What is the most effective and secure method for preventing SQL Injection attacks in application code?",
+    "category": "System Design",
+    "topic": "Consistent Hashing",
+    "difficulty": "Hard",
+    "question": "In a distributed cache using Consistent Hashing with K keys and N nodes, what happens on average when one new node is added (using virtual nodes)?",
     "options": [
       {
         "id": "A",
-        "text": "Concatenating strings after escaping single quotes manually"
+        "text": "Only about K / (N + 1) keys need to be remapped."
       },
       {
         "id": "B",
-        "text": "Using Parameterized Queries (Prepared Statements) or an ORM"
+        "text": "Nearly all K keys must be rehashed and moved."
       },
       {
         "id": "C",
-        "text": "Validating input length with client-side JavaScript only"
+        "text": "Exactly K / 2 keys are duplicated across all nodes."
       },
       {
         "id": "D",
-        "text": "Restricting database queries to GET requests"
+        "text": "Zero keys move; only read routing tables update."
       }
     ],
-    "correctOption": "B",
-    "explanation": "Parameterized queries separate SQL code from user-supplied data, ensuring database engines treat input strictly as literals rather than executable commands.",
+    "correctOption": "A",
+    "explanation": "Consistent hashing minimizes key movement on topology changes to O(K/N) keys rather than O(K) under naive modulo hashing.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.539Z",
-    "updatedAt": "2026-11-18T05:41:47.539Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-sd-12",
     "section": "section-3",
     "roleId": "role-soft-dev",
-    "category": "Concurrency & Threading",
-    "topic": "Deadlock Conditions",
+    "category": "Compilers & Languages",
+    "topic": "Garbage Collection",
     "difficulty": "Hard",
-    "question": "Which of the following is NOT one of Coffman's four necessary conditions for a deadlock to occur?",
+    "question": "What is the primary purpose of a \"Write Barrier\" in a generational or concurrent tri-color mark-and-sweep garbage collector?",
     "options": [
       {
         "id": "A",
-        "text": "Mutual Exclusion"
+        "text": "To record cross-generational or mutated references so live objects are not missed when scanning only young generation or running concurrently."
       },
       {
         "id": "B",
-        "text": "Hold and Wait"
+        "text": "To prevent stack overflow during recursive object marking."
       },
       {
         "id": "C",
-        "text": "Preemption of resources by kernel priority"
+        "text": "To make heap objects immutable after allocation."
       },
       {
         "id": "D",
-        "text": "Circular Wait"
+        "text": "To force immediate stop-the-world compaction on every pointer write."
       }
     ],
-    "correctOption": "C",
-    "explanation": "The condition is \"No Preemption\" (resources cannot be forcibly taken away). Allowing preemption eliminates deadlocks.",
+    "correctOption": "A",
+    "explanation": "Write barriers intercept pointer mutations (e.g. old -> young via card table or tri-color invariant) so GC never reclaims a reachable object.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.540Z",
-    "updatedAt": "2026-11-18T05:41:47.540Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-sd-13",
     "section": "section-3",
     "roleId": "role-soft-dev",
-    "category": "Networking",
-    "topic": "TCP vs UDP",
-    "difficulty": "Easy",
-    "question": "Why do live video streaming and real-time gaming services frequently utilize UDP rather than TCP?",
+    "category": "Web & HTTP",
+    "topic": "HTTP/2 & TCP Head-of-Line Blocking",
+    "difficulty": "Hard",
+    "question": "HTTP/2 multiplexes multiple streams over a single connection, yet still suffers from Head-of-Line (HoL) blocking at which layer, and how does HTTP/3 solve it?",
     "options": [
       {
         "id": "A",
-        "text": "UDP encrypts payload packets automatically"
+        "text": "TCP transport layer; HTTP/3 uses QUIC over UDP with independent per-stream recovery."
       },
       {
         "id": "B",
-        "text": "UDP does not incur connection establishment, retransmission, and head-of-line blocking latency"
+        "text": "TLS record layer; HTTP/3 removes encryption."
       },
       {
         "id": "C",
-        "text": "UDP guarantees 100% in-order delivery of every packet"
+        "text": "Application HPACK layer; HTTP/3 disables header compression."
       },
       {
         "id": "D",
-        "text": "TCP cannot be routed over public internet gateways"
+        "text": "DNS resolution layer; HTTP/3 embeds IP addresses in URLs."
       }
     ],
-    "correctOption": "B",
-    "explanation": "UDP trades reliability guarantees for speed, avoiding TCP handshake overhead, acknowledgement latency, and retransmissions.",
+    "correctOption": "A",
+    "explanation": "In HTTP/2, one lost TCP packet stalls all multiplexed streams in the kernel buffer. HTTP/3 uses QUIC (UDP) so packet loss only stalls the affected stream.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.541Z",
-    "updatedAt": "2026-11-18T05:41:47.541Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-sd-14",
     "section": "section-3",
     "roleId": "role-soft-dev",
-    "category": "Version Control",
-    "topic": "Git Branching & Rebase",
-    "difficulty": "Medium",
-    "question": "What is the key difference between `git merge feature` and `git rebase main` on a feature branch?",
+    "category": "Graph Algorithms",
+    "topic": "Shortest Paths",
+    "difficulty": "Hard",
+    "question": "Why does Dijkstra’s shortest-path algorithm fail on graphs with negative edge weights even if there are no negative cycles?",
     "options": [
       {
         "id": "A",
-        "text": "Rebase deletes all committed changes"
+        "text": "Dijkstra greedily finalizes the closest unvisited vertex assuming path distances never decrease later, which negative edges can violate."
       },
       {
         "id": "B",
-        "text": "Rebase rewrites project commit history to create a clean, linear progression without an extra merge commit"
+        "text": "Priority queues cannot store negative integers."
       },
       {
         "id": "C",
-        "text": "Merge changes the author timestamp of all parent commits"
+        "text": "Adjacency lists cannot represent negative weights."
       },
       {
         "id": "D",
-        "text": "There is no functional difference"
+        "text": "Dijkstra only works on DAGs."
       }
     ],
-    "correctOption": "B",
-    "explanation": "Git rebase reapplies commits on top of the specified base tip, producing a linear commit history free of merge commits.",
+    "correctOption": "A",
+    "explanation": "Once Dijkstra pops and settles a vertex u, a later longer-hop path containing a negative edge could yield a strictly shorter distance to u.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.543Z",
-    "updatedAt": "2026-11-18T05:41:47.543Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-sd-15",
     "section": "section-3",
     "roleId": "role-soft-dev",
-    "category": "Software Development Lifecycle",
-    "topic": "CI/CD Pipelines",
-    "difficulty": "Easy",
-    "question": "In automated CI/CD pipelines, what is the primary objective of Continuous Integration (CI)?",
+    "category": "Architecture & Scalability",
+    "topic": "Idempotency & Distributed Payments",
+    "difficulty": "Hard",
+    "question": "When designing a payment API that retries safely across unreliable networks, how should server-side idempotency be implemented?",
     "options": [
       {
         "id": "A",
-        "text": "Automatically deploying code directly to production without tests"
+        "text": "Client sends a unique Idempotency-Key; server atomically locks/checks it in a persistent store (with request hash) and replays the stored response on duplicates."
       },
       {
         "id": "B",
-        "text": "Frequently integrating code changes into a shared repository and running automated builds and unit tests to catch defects early"
+        "text": "Use HTTP GET instead of POST for payment execution."
       },
       {
         "id": "C",
-        "text": "Generating manual billing invoices for clients"
+        "text": "Disable client retries completely and rely on TCP keepalive."
       },
       {
         "id": "D",
-        "text": "Restricting developers to writing code only during office hours"
+        "text": "Deduplicate solely in an in-memory Node.js Map without database transactions."
       }
     ],
-    "correctOption": "B",
-    "explanation": "Continuous Integration focuses on regular merges and automated testing to detect regressions and build failures as early as possible.",
+    "correctOption": "A",
+    "explanation": "An atomic DB-backed Idempotency-Key inside the payment transaction guarantees at-most-once execution across retries and multiple server instances.",
     "marks": 1,
     "isApproved": true,
-    "createdAt": "2026-11-18T05:41:47.545Z",
-    "updatedAt": "2026-11-18T05:41:47.545Z"
+    "createdAt": "2026-12-30T13:30:00.000Z",
+    "updatedAt": "2026-12-30T13:30:00.000Z"
   },
   {
     "_id": "q-da-01",

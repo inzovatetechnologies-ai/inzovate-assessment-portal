@@ -98,6 +98,15 @@ export default async function handler(req, res) {
       }
     }
 
+    const isKgisl = String(payload.collegeName || '').toLowerCase().includes('kgisl');
+    if (isKgisl) {
+      payload.jobRoleId = 'role-soft-dev';
+      payload.jobRoleTitle = 'Software Developer';
+      payload.domainId = 'dom-01';
+      payload.domainName = 'Software Development';
+      payload.driveId = 'INZ-DRIVE-KGISL-2026';
+    }
+
     const now = new Date().toISOString();
 
     const resolvedRoleTitle =

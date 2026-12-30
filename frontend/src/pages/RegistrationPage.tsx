@@ -320,8 +320,32 @@ export const RegistrationPage: React.FC<RegistrationPageProps> = ({
     }
   };
 
-  const filteredRoles = jobRoles.filter((r) => r.domainId === formData.domainId);
-  const selectedRole = jobRoles.find((r) => r._id === formData.jobRoleId);
+  const isKgislSelected = formData.collegeName.toLowerCase().includes('kgisl');
+
+  useEffect(() => {
+    if (isKgislSelected) {
+      setFormData((prev) => {
+        if (
+          prev.driveId === 'INZ-DRIVE-KGISL-2026' &&
+          prev.domainId === 'dom-01' &&
+          prev.jobRoleId === 'role-soft-dev'
+        ) {
+          return prev;
+        }
+        return {
+          ...prev,
+          driveId: 'INZ-DRIVE-KGISL-2026',
+          domainId: 'dom-01',
+          jobRoleId: 'role-soft-dev',
+        };
+      });
+    }
+  }, [isKgislSelected]);
+
+  const filteredRoles = isKgislSelected
+    ? jobRoles.filter((r) => r._id === 'role-soft-dev')
+    : jobRoles.filter((r) => r.domainId === formData.domainId);
+  const selectedRole = jobRoles.find((r) => r._id === (isKgislSelected ? 'role-soft-dev' : formData.jobRoleId));
 
   const matchingColleges = colleges.filter((col) => {
     if (!formData.collegeName.trim()) return false;
@@ -852,16 +876,25 @@ export const RegistrationPage: React.FC<RegistrationPageProps> = ({
                 <label className="block text-xs font-semibold text-slate-700 mb-1">Recruitment Drive ID *</label>
                 <select
                   name="driveId"
-                  value={formData.driveId}
+                  value={isKgislSelected ? 'INZ-DRIVE-KGISL-2026' : formData.driveId}
                   onChange={handleChange}
-                  className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-xs focus:ring-2 focus:ring-blue-500 focus:outline-none bg-white"
+                  disabled={isKgislSelected}
+                  className={`w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-xs focus:ring-2 focus:ring-blue-500 focus:outline-none ${isKgislSelected ? 'bg-slate-100 text-slate-700 font-semibold cursor-not-allowed' : 'bg-white'}`}
                 >
-                  {drives.map((d) => (
-                    <option key={d._id} value={d.driveId}>
-                      {d.driveId} – {d.name} ({d.collegeName})
+                  {isKgislSelected ? (
+                    <option value="INZ-DRIVE-KGISL-2026">
+                      INZ-DRIVE-KGISL-2026 – KGiSL Institute of Technology Campus Recruitment Drive 2026
                     </option>
-                  ))}
-                  <option value="INZ-DRIVE-2026-01">INZ-DRIVE-2026-01 – Inzovate Campus Fresher Drive 2026</option>
+                  ) : (
+                    <>
+                      {drives.map((d) => (
+                        <option key={d._id} value={d.driveId}>
+                          {d.driveId} – {d.name} ({d.collegeName})
+                        </option>
+                      ))}
+                      <option value="INZ-DRIVE-2026-01">INZ-DRIVE-2026-01 – Inzovate Campus Fresher Drive 2026</option>
+                    </>
+                  )}
                 </select>
               </div>
 
@@ -870,18 +903,25 @@ export const RegistrationPage: React.FC<RegistrationPageProps> = ({
                 <label className="block text-xs font-semibold text-slate-700 mb-1">Target Professional Domain *</label>
                 <select
                   name="domainId"
-                  value={formData.domainId}
+                  value={isKgislSelected ? 'dom-01' : formData.domainId}
                   onChange={handleDomainSelect}
-                  className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-xs focus:ring-2 focus:ring-blue-500 focus:outline-none bg-white font-medium"
+                  disabled={isKgislSelected}
+                  className={`w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-xs focus:ring-2 focus:ring-blue-500 focus:outline-none font-medium ${isKgislSelected ? 'bg-slate-100 text-slate-700 cursor-not-allowed' : 'bg-white'}`}
                 >
-                  {domains.map((dom) => (
-                    <option key={dom._id} value={dom._id}>
-                      {dom.name} {dom.code ? `(${dom.code})` : ''}
-                    </option>
-                  ))}
-                  {/* Explicit fallback option if domains list is loading */}
-                  {!domains.some((d) => d.name === 'Process Associate') && (
-                    <option value="dom-13">Process Associate (PROC-ASSOC)</option>
+                  {isKgislSelected ? (
+                    <option value="dom-01">Software Development (SW-DEV)</option>
+                  ) : (
+                    <>
+                      {domains.map((dom) => (
+                        <option key={dom._id} value={dom._id}>
+                          {dom.name} {dom.code ? `(${dom.code})` : ''}
+                        </option>
+                      ))}
+                      {/* Explicit fallback option if domains list is loading */}
+                      {!domains.some((d) => d.name === 'Process Associate') && (
+                        <option value="dom-13">Process Associate (PROC-ASSOC)</option>
+                      )}
+                    </>
                   )}
                 </select>
               </div>
@@ -891,11 +931,14 @@ export const RegistrationPage: React.FC<RegistrationPageProps> = ({
                 <label className="block text-xs font-semibold text-slate-700 mb-1">Applied Job Role *</label>
                 <select
                   name="jobRoleId"
-                  value={formData.jobRoleId}
+                  value={isKgislSelected ? 'role-soft-dev' : formData.jobRoleId}
                   onChange={handleRoleSelect}
-                  className="w-full px-3.5 py-2.5 rounded-lg border border-blue-400 bg-blue-50/50 text-xs font-semibold text-blue-900 focus:ring-2 focus:ring-blue-500 focus:outline-none"
+                  disabled={isKgislSelected}
+                  className={`w-full px-3.5 py-2.5 rounded-lg border border-blue-400 text-xs font-semibold text-blue-900 focus:ring-2 focus:ring-blue-500 focus:outline-none ${isKgislSelected ? 'bg-blue-100/80 cursor-not-allowed' : 'bg-blue-50/50'}`}
                 >
-                  {filteredRoles.length > 0 ? (
+                  {isKgislSelected ? (
+                    <option value="role-soft-dev">Software Developer (SD-01)</option>
+                  ) : filteredRoles.length > 0 ? (
                     filteredRoles.map((role) => (
                       <option key={role._id} value={role._id}>
                         {role.title} ({role.code})
